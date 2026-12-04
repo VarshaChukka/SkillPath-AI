@@ -1,0 +1,13 @@
+{
+  "version": "1",
+  "aliases": {
+    "ml": "machine_learning",
+    "machine learning": "machine_learning",
+    "dl": "deep_learning",
+    "deep learning": "deep_learning",
+    "nlp": "nlp",
+    "natural language processing": "nlp",
+    "cv": "computer_vision",
+    "computer vision": "computer_vision"
+  }
+}
