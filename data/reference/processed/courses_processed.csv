@@ -1,0 +1,61 @@
+course_id,course_name,skill_index,improvement,duration_hours,skill_ids,effects
+1,Course_1 - Pandas & Docker,"35,49,3,62,58","0.306,0.205,0.1,0.292,0.104",40,"['pandas', 'docker', 'c_sharp', 'iot_protocols_mqtt', 'iam']","[0.306, 0.205, 0.1, 0.292, 0.104]"
+2,Course_2 - Data Warehousing & iOS,"44,21,70,42,57","0.371,0.115,0.178,0.212,0.285",46,"['data_warehousing', 'ios', 'aerospace_engineering', 'hadoop', 'siem']","[0.371, 0.115, 0.178, 0.212, 0.285]"
+3,Course_3 - Control Systems & Linux,"68,102,42,79","0.155,0.145,0.138,0.322",30,"['control_systems', 'linux', 'hadoop', 'healthcare_data']","[0.155, 0.145, 0.138, 0.322]"
+4,Course_4 - C++,"2,29","0.331,0.22",22,"['cpp', 'postgresql']","[0.331, 0.22]"
+5,Course_5 - Graphic Design & Excel,"92,86,79","0.371,0.294,0.192",34,"['graphic_design', 'excel', 'healthcare_data']","[0.371, 0.294, 0.192]"
+6,Course_6 - TensorFlow,"38,17","0.182,0.269",18,"['tensorflow', 'flask']","[0.182, 0.269]"
+7,Course_7 - React,10,0.252,10,['react'],[0.252]
+8,Course_8 - NoSQL,26,0.376,15,['nosql'],[0.376]
+9,Course_9 - Python & UX Research,"0,91","0.214,0.32",21,"['python', 'ux_research']","[0.214, 0.32]"
+10,Course_10 - Kotlin & PHP,"22,8,63,3,47,99","0.184,0.317,0.225,0.398,0.313,0.193",65,"['kotlin', 'php', 'sensors', 'c_sharp', 'azure', 'problem_solving']","[0.184, 0.317, 0.225, 0.398, 0.313, 0.193]"
+11,Course_11 - Precision Agriculture,84,0.341,14,['precision_agriculture'],[0.341]
+12,Course_12 - Linux,102,0.247,10,['linux'],[0.247]
+13,Course_13 - Spring & Node.js,"18,15,10,55","0.245,0.144,0.112,0.217",29,"['spring', 'node_js', 'react', 'networking']","[0.245, 0.144, 0.112, 0.217]"
+14,Course_14 - FPGA & MySQL,"64,28,50","0.342,0.281,0.262",35,"['fpga', 'mysql', 'kubernetes']","[0.342, 0.281, 0.262]"
+15,Course_15 - CI/CD,"52,32","0.301,0.12",17,"['ci_cd', 'deep_learning']","[0.301, 0.12]"
+16,Course_16 - Matlab/Simulink & APIs,"69,104,87","0.131,0.167,0.34",26,"['matlab_simulink', 'apis', 'accounting']","[0.131, 0.167, 0.34]"
+17,Course_17 - iOS & Leadership,"21,97,13","0.388,0.388,0.311",43,"['ios', 'leadership', 'svelte']","[0.388, 0.388, 0.311]"
+18,Course_18 - Matlab/Simulink,69,0.213,9,['matlab_simulink'],[0.213]
+19,Course_19 - Accounting,87,0.108,4,['accounting'],[0.108]
+20,Course_20 - Redis,30,0.357,14,['redis'],[0.357]
+21,Course_21 - C# & Avionics,"3,73,48","0.349,0.281,0.178",32,"['c_sharp', 'avionics', 'gcp']","[0.349, 0.281, 0.178]"
+22,Course_22 - Scikit-learn & PLC,"37,67","0.264,0.309",23,"['scikit_learn', 'plc']","[0.264, 0.309]"
+23,Course_23 - Python & Teamwork,"0,96,86,71","0.144,0.309,0.191,0.397",42,"['python', 'teamwork', 'excel', 'satellite_systems']","[0.144, 0.309, 0.191, 0.397]"
+24,Course_24 - Orbital Mechanics & Risk Management,"72,88,38,26","0.193,0.186,0.134,0.391",36,"['orbital_mechanics', 'risk_management', 'tensorflow', 'nosql']","[0.193, 0.186, 0.134, 0.391]"
+25,Course_25 - GCP & Penetration Testing,"48,54,49","0.127,0.389,0.22",29,"['gcp', 'penetration_testing', 'docker']","[0.127, 0.389, 0.22]"
+26,Course_26 - MySQL,"28,53","0.151,0.226",15,"['mysql', 'cybersecurity']","[0.151, 0.226]"
+27,Course_27 - MATLAB & Swift,"74,23","0.286,0.103",16,"['matlab', 'swift']","[0.286, 0.103]"
+28,Course_28 - Shell Scripting & Docker,"103,49,10,5,78","0.329,0.14,0.131,0.202,0.17",39,"['shell_scripting', 'docker', 'react', 'typescript', 'pharmacology']","[0.329, 0.14, 0.131, 0.202, 0.17]"
+29,Course_29 - Satellite Systems,71,0.238,10,['satellite_systems'],[0.238]
+30,Course_30 - Financial Modelling & Microcontrollers,"85,60,86,4,43,82","0.362,0.2,0.123,0.134,0.118,0.284",49,"['financial_modelling', 'microcontrollers', 'excel', 'javascript', 'kafka', 'remote_sensing']","[0.362, 0.2, 0.123, 0.134, 0.118, 0.284]"
+31,Course_31 - PLC & Control Systems,"67,68,39,66","0.164,0.304,0.304,0.303",43,"['plc', 'control_systems', 'pytorch', 'automation']","[0.164, 0.304, 0.304, 0.303]"
+32,Course_32 - Computer Vision,34,0.202,8,['computer_vision'],[0.202]
+33,Course_33 - Kubernetes,"50,51","0.3,0.217",21,"['kubernetes', 'terraform']","[0.3, 0.217]"
+34,Course_34 - Swift & Medical Imaging,"23,76,10,31,41,94","0.103,0.139,0.396,0.126,0.213,0.296",51,"['swift', 'medical_imaging', 'react', 'machine_learning', 'spark', 'animation']","[0.103, 0.139, 0.396, 0.126, 0.213, 0.296]"
+35,Course_35 - MATLAB & CSS,"74,7,98","0.205,0.243,0.133",23,"['matlab', 'css', 'project_management']","[0.205, 0.243, 0.133]"
+36,Course_36 - Kubernetes & Data Warehousing,"50,44,52,62","0.377,0.156,0.132,0.253",37,"['kubernetes', 'data_warehousing', 'ci_cd', 'iot_protocols_mqtt']","[0.377, 0.156, 0.132, 0.253]"
+37,Course_37 - 3D Modeling & C#,"93,3,89,9,36","0.175,0.354,0.194,0.159,0.235",45,"['3d_modeling', 'c_sharp', 'quantitative_finance', 'ruby', 'numpy']","[0.175, 0.354, 0.194, 0.159, 0.235]"
+38,Course_38 - Vue.js,"12,33,105","0.382,0.216,0.254",34,"['vue_js', 'nlp', 'sql_optimization']","[0.382, 0.216, 0.254]"
+39,Course_39 - Shell Scripting & MATLAB,"103,74,77,27,90","0.289,0.156,0.154,0.142,0.321",42,"['shell_scripting', 'matlab', 'bioinformatics', 'mongodb', 'ui_design']","[0.289, 0.156, 0.154, 0.142, 0.321]"
+40,Course_40 - Risk Management & Computer Vision,"88,34","0.176,0.357",21,"['risk_management', 'computer_vision']","[0.176, 0.357]"
+41,Course_41 - UX Research,"91,1","0.323,0.131",18,"['ux_research', 'java']","[0.323, 0.131]"
+42,Course_42 - React & Data Warehousing,"10,44,73,80","0.153,0.138,0.116,0.277",27,"['react', 'data_warehousing', 'avionics', 'soil_science']","[0.153, 0.138, 0.116, 0.277]"
+43,Course_43 - Quantitative Finance & Excel,"89,86,35,104","0.262,0.12,0.156,0.381",37,"['quantitative_finance', 'excel', 'pandas', 'apis']","[0.262, 0.12, 0.156, 0.381]"
+44,Course_44 - Data Warehousing & Linux,"44,102","0.364,0.307",27,"['data_warehousing', 'linux']","[0.364, 0.307]"
+45,Course_45 - Scikit-learn,37,0.166,7,['scikit_learn'],[0.166]
+46,Course_46 - Git,"101,24,81","0.134,0.32,0.215",27,"['git', 'flutter', 'agronomy']","[0.134, 0.32, 0.215]"
+47,Course_47 - iOS & Pandas,"21,35,44,48","0.321,0.334,0.123,0.152",37,"['ios', 'pandas', 'data_warehousing', 'gcp']","[0.321, 0.334, 0.123, 0.152]"
+48,Course_48 - Aerospace Engineering,"70,46,75","0.224,0.11,0.215",22,"['aerospace_engineering', 'aws', 'clinical_trials']","[0.224, 0.11, 0.215]"
+49,Course_49 - ROS & Python,"65,0,67,63","0.376,0.16,0.167,0.255",38,"['ros', 'python', 'plc', 'sensors']","[0.376, 0.16, 0.167, 0.255]"
+50,Course_50 - Firewalls & SQL,"56,25,19","0.395,0.146,0.118",26,"['firewalls', 'sql', 'express']","[0.395, 0.146, 0.118]"
+51,Course_51 - Embedded C & CSS,"59,7,95,14","0.167,0.209,0.33,0.182",36,"['embedded_c', 'css', 'communication', 'next_js']","[0.167, 0.209, 0.33, 0.182]"
+52,Course_52 - Big Data & RTOS,"40,61,11","0.108,0.318,0.308",29,"['big_data', 'rtos', 'angular']","[0.108, 0.318, 0.308]"
+53,Course_53 - GIS & Communication,"83,95,73,20","0.28,0.31,0.313,0.324",49,"['gis', 'communication', 'avionics', 'android']","[0.28, 0.31, 0.313, 0.324]"
+54,Course_54 - PHP,"8,16,100","0.319,0.162,0.342",33,"['php', 'django', 'critical_thinking']","[0.319, 0.162, 0.342]"
+55,Course_55 - React & GIS,"10,83","0.397,0.244",26,"['react', 'gis']","[0.397, 0.244]"
+56,Course_56 - Quantitative Finance & Networking,"89,55","0.317,0.215",21,"['quantitative_finance', 'networking']","[0.317, 0.215]"
+57,Course_57 - Docker,49,0.373,15,['docker'],[0.373]
+58,Course_58 - Swift & APIs,"23,104,63,6","0.145,0.319,0.124,0.336",37,"['swift', 'apis', 'sensors', 'html']","[0.145, 0.319, 0.124, 0.336]"
+59,Course_59 - Android & Vue.js,"20,12,2,68,45","0.162,0.265,0.35,0.106,0.336",49,"['android', 'vue_js', 'cpp', 'control_systems', 'cloud_computing']","[0.162, 0.265, 0.35, 0.106, 0.336]"
+60,Course_60 - TensorFlow,38,0.313,13,['tensorflow'],[0.313]
