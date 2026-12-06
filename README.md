@@ -11,7 +11,7 @@
 
   **Discover career opportunities. Identify missing skills. Build a personalized learning path.**
 
-  [Overview](#overview) · [Features](#features) · [Architecture](#system-architecture) · [Research](#research--evaluation) · [Setup](#local-setup)
+ [Overview](#overview) · [Datasets](#datasets) · [Features](#features) · [Architecture](#system-architecture) · [Research](#research--evaluation) · [Setup](#local-setup)
 </div>
 
 ---
@@ -23,6 +23,27 @@ SkillPath AI is a full-stack career intelligence platform that connects a learne
 | Career roles | Skill dimensions | Research learner profiles | Research courses |
 | :---: | :---: | :---: | :---: |
 | **250** | **106** | **500** | **60** |
+
+
+## Datasets
+
+SkillPath AI uses structured datasets representing career requirements, learner skill profiles and course-level learning outcomes.
+
+| Dataset | Records | Description |
+| --- | ---: | --- |
+| Job Roles | 250 | Career roles and required skill proficiency levels |
+| Learner Profiles | 500 | Learner skill profiles used for training and evaluation |
+| Courses | 60 | Learning resources with skill improvement estimates and duration |
+| Skill Taxonomy | 106 skills | Standardized skill dimensions used across the system |
+
+The datasets are organized into three layers:
+
+- **Raw Data:** Original Excel and CSV datasets.
+- **Processed Data:** Cleaned and standardized datasets used for training, evaluation and database seeding.
+- **Reference Data:** Skill taxonomy and supporting metadata.
+
+[Raw Datasets](data/raw/) · [Processed Datasets](data/processed/) · [Skill Taxonomy](data/reference/)
+
 
 ## Application preview
 
@@ -54,7 +75,7 @@ flowchart TD
     A --> R[Learning recommendations]
     A --> K[Knowledge graph and assessments]
     A <--> D[(SQLAlchemy / PostgreSQL)]
-    O[Local research datasets] --> P[Data processing and seeding]
+    O[Raw and processed datasets] --> P[Data processing and seeding]
     P --> D
     P --> E[Gymnasium learning environment]
     E --> M[Q-learning / DQN / Baselines]
@@ -97,22 +118,32 @@ The project includes a Gymnasium learning environment, tabular Q-learning, deep 
 ## Repository structure
 
 ```text
+
 SkillPath-AI/
 ├── backend/          # API, services, database models and migrations
 ├── frontend/         # React application
 ├── src/skillpath/    # Career intelligence, NLP, RL and recommendations
-├── data/reference/   # Skill taxonomy
+├── data/
+│   ├── raw/          # Original datasets
+│   │   ├── jobs/
+│   │   ├── learners/
+│   │   ├── courses/
+│   │   └── external/
+│   ├── processed/    # Cleaned and standardized datasets
+│   └── reference/    # Skill taxonomy
 ├── checkpoints/      # Trained model artifacts
 ├── results/          # Experiment outputs and training plots
 ├── scripts/          # Processing, seeding, training and evaluation
 ├── tests/            # Unit and integration tests
 ├── docs/             # Engineering and research documentation
 └── render.yaml       # Backend deployment configuration
+
 ```
 
 ## Local setup
 
-Prerequisites: Python 3.11+, Node.js and npm. Local dataset files are required for dataset-dependent processing, seeding and tests; they are not included in this repository.
+Prerequisites: Python 3.11+, Node.js and npm.
+The required datasets are included in the repository and are available after cloning. They support data preprocessing, database seeding, model training and evaluation.
 
 ```bash
 git clone https://github.com/VarshaChukka/SkillPath-AI.git
@@ -120,7 +151,7 @@ cd SkillPath-AI
 python -m pip install -r requirements.txt -r requirements-dev.txt
 ```
 
-With the required local datasets in place:
+Initialize the database and start the backend:
 
 ```bash
 python scripts/seed_database.py
@@ -153,7 +184,7 @@ npm test
 npm run build
 ```
 
-Dataset-dependent checks require the local data described above.
+Dataset-dependent tests use the datasets included in the repository.
 
 ---
 <div align="center">
