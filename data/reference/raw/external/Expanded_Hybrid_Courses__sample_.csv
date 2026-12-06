@@ -1,0 +1,29 @@
+course_id,course_name,skill_index,improvement
+1,Python for Everybody (Beginner),0,0.30
+2,Advanced Python Programming,0,0.25
+3,Introduction to SQL,1,0.28
+4,Advanced SQL and Database Optimization,1,0.22
+5,Machine Learning A-Z: Beginner to Advanced,"2,3","0.30,0.20"
+6,Deep Learning with TensorFlow,2,0.35
+7,Applied Machine Learning Projects,"2,5","0.25,0.20"
+8,Data Analysis with Python (Pandas & NumPy),"0,5","0.20,0.25"
+9,Data Visualization with Python (Matplotlib/Seaborn),"0,5","0.18,0.20"
+10,Statistics for Data Science,10,0.30
+11,Probability & Statistics Refresher,10,0.22
+12,R Programming for Data Science,9,0.28
+13,Introduction to Cloud Computing (AWS/Azure/GCP),4,0.30
+14,AWS Certified Cloud Practitioner (Foundations),4,0.25
+15,Azure Fundamentals,4,0.22
+16,Cybersecurity Essentials,"4,11","0.18,0.15"
+17,Ethical Hacking Basics (Penetration Testing),4,0.20
+18,Intro to Java Programming,7,0.30
+19,Java for Backend Developers,7,0.22
+20,C# and .NET Fundamentals,8,0.30
+21,Full-Stack Web Development (Python + JS),"0,5","0.18,0.18"
+22,SQL + Data Modeling for Analysts,"1,5","0.20,0.20"
+23,Communication & Presentation Skills,11,0.30
+24,Teamwork & Collaboration Workshop,12,0.25
+25,Capstone: Real-World Data Science Project,"0,2,5","0.15,0.20,0.20"
+26,Time Series Analysis and Forecasting,"2,10","0.18,0.18"
+27,Machine Learning Operations (MLOps) Basics,"2,4","0.18,0.20"
+28,Intro to Big Data & Spark,"5,4","0.18,0.18"
