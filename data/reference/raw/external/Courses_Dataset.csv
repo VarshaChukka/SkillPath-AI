@@ -1,8 +1,0 @@
-course_id,course_name,skill_index,improvement
-1,Intro to Python,0,0.3
-2,SQL for Data Science,1,0.25
-3,Machine Learning Basics,2,0.4
-4,Cloud Fundamentals,3,0.35
-5,Cybersecurity Essentials,4,0.3
-6,Data Analysis Projects,5,0.35
-7,Communication Skills Workshop,10,0.25
