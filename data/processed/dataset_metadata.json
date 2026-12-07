@@ -1,0 +1,16 @@
+{
+  "job_role_count": 250,
+  "learner_count": 500,
+  "course_count": 60,
+  "skill_count": 106,
+  "source_sha256": {
+    "jobs": "0dbf402d0a1aadb8ead2ba94d466aaa0cda2c7263bba648bcd0f2f681e92cbb3",
+    "learners": "805db6ee961e26f807e975f462d7ad67a7f535a834f3e46779957e3b2a9d7633",
+    "courses": "51eb881cc8233b760c807febf6b88e2c106df338159cdd3a2dc3de6289110bac"
+  },
+  "provenance": {
+    "learners": "audited learner profile dataset; synthetic profile status is not established",
+    "jobs": "offline validated role requirement dataset",
+    "courses": "offline course catalog"
+  }
+}
