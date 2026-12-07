@@ -55,27 +55,68 @@ def _load_sentence_transformer():
     return SentenceTransformer("sentence-transformers/all-MiniLM-L6-v2")
 
 
-def semantic_match_skills(text: str, taxonomy: list[str], threshold: float = 0.65) -> list[dict]:
-    """Optional embedding-based fallback for semantically related skills."""
+
+def semantic_match_skills(
+    text: str,
+    taxonomy: list[str],
+    threshold: float = 0.65,
+) -> list[dict]:
+    """Combine deterministic exact matching with optional semantic matching."""
+
+    if not text.strip() or not taxonomy:
+        return []
+
+    # Always preserve explicitly mentioned skills.
+    exact_matches = match_skills(text, taxonomy)
+
+    matches = {
+        match["skill_id"]: match
+        for match in exact_matches
+    }
+
+    # Use embeddings to discover additional related skills.
     try:
         from sentence_transformers import util
-        model = _load_sentence_transformer()
-    except Exception:
-        return match_skills(text, taxonomy)
 
-    skill_embeddings = model.encode(taxonomy, normalize_embeddings=True)
-    text_embeddings = model.encode([text[:2000]], normalize_embeddings=True)
-    similarities = util.cos_sim(text_embeddings, skill_embeddings).cpu().numpy()[0]
-    matches = []
-    for name, similarity in zip(taxonomy, similarities):
-        if float(similarity) >= threshold:
-            matches.append({
-                "skill": name,
-                "skill_id": normalize_skill_name(name),
-                "confidence": round(float(similarity), 4),
-                "source": "semantic_embedding",
-            })
-    return matches
+        model = _load_sentence_transformer()
+
+        skill_embeddings = model.encode(
+            taxonomy,
+            normalize_embeddings=True,
+        )
+
+        text_embeddings = model.encode(
+            [text[:2000]],
+            normalize_embeddings=True,
+        )
+
+        similarities = util.cos_sim(
+            text_embeddings,
+            skill_embeddings,
+        ).cpu().numpy()[0]
+
+        for name, similarity in zip(taxonomy, similarities):
+            skill_id = normalize_skill_name(name)
+            score = float(similarity)
+
+            # Preserve exact matches and prevent duplicates.
+            if skill_id in matches:
+                continue
+
+            if score >= threshold:
+                matches[skill_id] = {
+                    "skill": name,
+                    "skill_id": skill_id,
+                    "confidence": round(score, 4),
+                    "source": "semantic_embedding",
+                }
+
+    except Exception:
+        # Exact matching remains available even if embeddings fail.
+        return list(matches.values())
+
+    return list(matches.values())
+
 
 
 def extract_evidence(text: str) -> dict:
